@@ -39,5 +39,5 @@ Oauth protocol이 아니었기 때문에, 지간표와의 연동에 실패하였
 유지보수
 
 ## 2025 가을학기
-passkey를 도입하였습니다.
+[Dohyun Kim](https://github.com/dohyun06)이 로그인 과정에서 passkey를 도입하였습니다.
 
